@@ -1,0 +1,77 @@
+
+/* ---------- 1. Color palette ---------- */
+:root {
+  --vanilla: #fbf0e1;   /* page background */
+  --butter:  #efd6b8;   /* alternate section bands */
+  --caramel: #C08552;   /* main accent */
+  --deep:    #8a5a2b;   /* dark caramel (shadows, focus) */
+  --ink:     #3d2210;   /* text */
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--vanilla);
+  color: var(--ink);
+  overflow-x: hidden;   
+}
+
+
+h1, h2, h3, .font-display {
+  font-family: 'Fraunces', serif;
+}
+
+.script {
+  font-family: 'Caveat', cursive;
+}
+
+.drip-bar {
+  height: 34px;
+  border-top: 6px solid var(--caramel);
+  background:
+    radial-gradient(circle at 20px 0, var(--caramel) 0 16px, transparent 17px) 0 0 / 60px 34px repeat-x,
+    radial-gradient(circle at 48px 0, var(--caramel) 0 11px, transparent 12px) 0 0 / 60px 24px repeat-x;
+}
+
+
+
+.photo-box {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 4 / 5;
+  border: 6px solid var(--caramel);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--butter);
+  box-shadow: 14px 14px 0 var(--deep);
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+
+.card {
+  background: #fff7e6;
+  border: 2px solid rgba(192, 133, 82, .35);
+}
+
+
+
+a:focus-visible {
+  outline: 3px solid var(--deep);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
